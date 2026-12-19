@@ -2,7 +2,7 @@
 
 Welcome to the source code of my personal portfolio website! This project is designed to be an **ultra-premium, highly interactive, and screen-friendly** showcase of my skills as a Full-Stack & AI/ML Developer.
 
-Check out the live site here: [Insert Live Vercel Link Here]
+Check out the live site here: [(https://pranav-portfolio-sepia.vercel.app/)]
 
 ## ✨ Key Features
 
