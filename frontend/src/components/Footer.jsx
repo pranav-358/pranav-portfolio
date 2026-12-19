@@ -2,13 +2,13 @@ import React from "react";
 import { 
   FaGithub, 
   FaLinkedinIn, 
-  FaTwitter, 
   FaEnvelope, 
   FaHeart, 
   FaReact,
   FaMapMarkerAlt,
   FaPhoneAlt
 } from "react-icons/fa";
+import { SiLeetcode } from "react-icons/si";
 
 const Footer = () => {
   // Smooth scroll back to the top of the page
@@ -20,10 +20,10 @@ const Footer = () => {
   };
 
   const socials = [
-    { icon: <FaGithub size={16} />, link: "https://github.com/prathamesh-ingle", color: "hover:bg-white hover:text-[#1a1a1a] hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]" },
-    { icon: <FaLinkedinIn size={16} />, link: "https://www.linkedin.com/in/prathamesh-ingle-662382342", color: "hover:bg-[#0A66C2] hover:text-white hover:shadow-[0_0_20px_rgba(10,102,194,0.5)]" },
-    { icon: <FaTwitter size={16} />, link: "https://twitter.com/your-twitter", color: "hover:bg-[#1DA1F2] hover:text-white hover:shadow-[0_0_20px_rgba(29,161,242,0.5)]" },
-    { icon: <FaEnvelope size={16} />, link: "mailto:prathameshingle72@gmail.com", color: "hover:bg-[#ea4335] hover:text-white hover:shadow-[0_0_20px_rgba(234,67,53,0.5)]" }
+    { label: "GitHub", icon: <FaGithub size={16} />, link: "https://github.com/pranav-358", color: "hover:bg-white hover:text-[#1a1a1a] hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]" },
+    { label: "LinkedIn", icon: <FaLinkedinIn size={16} />, link: "https://www.linkedin.com/in/pranav-tayade-pst358", color: "hover:bg-[#0A66C2] hover:text-white hover:shadow-[0_0_20px_rgba(10,102,194,0.5)]" },
+    { label: "LeetCode", icon: <SiLeetcode size={16} />, link: "https://leetcode.com/u/pranavtayade_358", color: "hover:bg-[#FFA116] hover:text-[#1a1a1a] hover:shadow-[0_0_20px_rgba(255,161,22,0.5)]" },
+    { label: "Email", icon: <FaEnvelope size={16} />, link: "mailto:pranavtayade197@gmail.com", color: "hover:bg-[#ea4335] hover:text-white hover:shadow-[0_0_20px_rgba(234,67,53,0.5)]" }
   ];
 
   const navLinks = [
@@ -55,17 +55,18 @@ const Footer = () => {
               <span className="text-white transform -skew-x-12 mx-1">/</span>
               <span className="text-[#ff0055] drop-shadow-[0_0_8px_rgba(255,0,85,0.5)] group-hover:translate-y-1 transition-transform duration-300">&gt;</span>
               <span className="ml-2 text-white tracking-tight font-sans group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#ff8c00] group-hover:to-[#ff0055] transition-all duration-500">
-                Prathamesh.
+                Pranav.
               </span>
             </div>
             <p className="text-gray-400 font-medium text-sm leading-relaxed max-w-sm mb-6">
-              A passionate Full Stack Developer architecting robust backend systems and designing seamless digital experiences.
+              An Information Technology undergraduate building full-stack web applications, applied AI/ML systems, and reliable backend architectures.
             </p>
             <div className="flex items-center gap-3">
               {socials.map((social, index) => (
                 <a 
                   key={index}
-                  href={social.link} 
+                  href={social.link}
+                  aria-label={social.label}
                   target="_blank" 
                   rel="noreferrer" 
                   className={`w-10 h-10 shrink-0 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 transition-all duration-300 ${social.color} hover:border-transparent hover:-translate-y-1`}
@@ -97,17 +98,17 @@ const Footer = () => {
           <div className="flex flex-col items-start lg:col-span-4" data-aos="fade-left" data-aos-delay="300">
             <h4 className="text-white font-black tracking-[0.2em] text-[10px] uppercase mb-4 border-b-2 border-[#ff0055]/50 pb-1">Contact Details</h4>
             <div className="flex flex-col gap-4 text-gray-400 font-medium text-sm">
-              <a href="mailto:prathameshingle72@gmail.com" className="flex items-center gap-3 hover:text-[#ff8c00] transition-colors duration-300 group">
+              <a href="mailto:pranavtayade197@gmail.com" className="flex items-center gap-3 hover:text-[#ff8c00] transition-colors duration-300 group">
                 <div className="w-8 h-8 shrink-0 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white group-hover:bg-[#ff8c00] group-hover:border-[#ff8c00] transition-all duration-300 shadow-md">
                   <FaEnvelope size={12} />
                 </div>
-                <span className="break-all">prathameshingle72@gmail.com</span>
+                <span className="break-all">pranavtayade197@gmail.com</span>
               </a>
-              <a href="tel:+919146005002" className="flex items-center gap-3 hover:text-[#ff0055] transition-colors duration-300 group">
+              <a href="tel:+917218821770" className="flex items-center gap-3 hover:text-[#ff0055] transition-colors duration-300 group">
                 <div className="w-8 h-8 shrink-0 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white group-hover:bg-[#ff0055] group-hover:border-[#ff0055] transition-all duration-300 shadow-md">
                   <FaPhoneAlt size={12} />
                 </div>
-                <span>+91 9146005002</span>
+                <span>+91 7218821770</span>
               </a>
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 shrink-0 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white shadow-md">
@@ -123,7 +124,7 @@ const Footer = () => {
         {/* --- BOTTOM COPYRIGHT BAR (COMPACT) --- */}
         <div className="flex flex-col-reverse md:flex-row justify-between items-center pt-5 border-t border-white/10 gap-4 relative">
           <p className="text-gray-500 font-bold text-[9px] uppercase tracking-[0.2em] text-center md:text-left">
-            &copy; {new Date().getFullYear()} Prathamesh Ingle. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Pranav Tayade. All Rights Reserved.
           </p>
           
           <div className="flex items-center gap-1.5 text-gray-400 font-bold text-[10px] tracking-widest bg-white/5 px-4 py-2 rounded-full border border-white/5">
